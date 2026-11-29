@@ -4,10 +4,10 @@
   inputs = {
     self.submodules = true;
 
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     preservation.url = "github:nix-community/preservation";
@@ -30,7 +30,7 @@
     }:
     let
       system = "x86_64-linux";
-      systemVersion = "26.05";
+      systemVersion = "26.11";
 
       mkPkgsUnstable = s: import nixpkgs-unstable {
         system = s;

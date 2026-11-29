@@ -33,7 +33,6 @@
       unstable.opencode
       unstable.antigravity-hub
       unstable.antigravity-cli
-      unstable.antigravity-acp
       unstable.zed-editor
       unstable.postman
       file
