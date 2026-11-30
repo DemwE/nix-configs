@@ -12,6 +12,7 @@ let
     nasm    = pkgs.custom.toolchain-nasm;
     esp     = pkgs.custom.toolchain-esp;
     php     = pkgs.custom.toolchain-php;
+    r       = pkgs.custom.toolchain-r;
   };
 in
 {
