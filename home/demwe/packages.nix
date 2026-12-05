@@ -29,7 +29,6 @@
       custom.idea
       custom.datagrip
       unstable.vscode
-      unstable.unityhub
       unstable.opencode
       unstable.antigravity-hub
       unstable.antigravity-cli
