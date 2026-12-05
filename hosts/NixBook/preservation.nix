@@ -1,7 +1,6 @@
 { lib, pkgs, config, ... }:
 {
-  # Enable systemd-based initrd and include required tools for BTRFS and filesystem setup
-  boot.initrd.systemd.enable = true;
+  # Include required tools for BTRFS and filesystem setup in initrd
   boot.initrd.systemd.initrdBin = [
     pkgs.btrfs-progs
     pkgs.e2fsprogs
