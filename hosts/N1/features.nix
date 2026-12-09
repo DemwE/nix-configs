@@ -5,6 +5,7 @@
     storage.enable = true;
     thermald.enable = true;
     tailscale.enable = true;
+    netbird.enable = true;
   };
 
   my.packages.server.enable = true;

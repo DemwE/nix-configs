@@ -7,8 +7,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager = {
-      # url = "github:nix-community/home-manager/release-26.11";
-      url = "github:nix-community/home-manager/master";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     preservation.url = "github:nix-community/preservation";
@@ -33,16 +32,16 @@
       system = "x86_64-linux";
       systemVersion = "26.11";
 
-      mkPkgsUnstable = s: import nixpkgs-unstable {
-        system = s;
-        config = {
-          allowUnfree = true;
-          permittedInsecurePackages = [
+      mkPkgsUnstable =
+        s:
+        import nixpkgs-unstable {
+          system = s;
+          config.allowUnfree = true;
+          config.permittedInsecurePackages = [
             "clion-2026.2.4.1"
             "rider-2026.2.4"
           ];
         };
-      };
 
       pkgsUnstable = mkPkgsUnstable system;
 

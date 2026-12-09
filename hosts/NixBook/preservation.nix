@@ -88,6 +88,9 @@
       ]
       ++ lib.optionals config.my.services.tailscale.enable [
         "/var/lib/tailscale"
+      ]
+      ++ lib.optionals config.my.services.netbird.enable [
+        "/var/lib/netbird"
       ];
     };
   };
