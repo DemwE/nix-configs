@@ -13,7 +13,7 @@
     preservation.url = "github:nix-community/preservation";
     nix-dokploy.url = "github:el-kurto/nix-dokploy";
     nix-flatpak = {
-      url = "github:gmodena/nix-flatpak/v0.7.0";
+      url = "github:gmodena/nix-flatpak/v0.8.0";
       flake = false;
     };
   };
