@@ -40,6 +40,4 @@
       ui.enable = true;
     };
   };
-
-  services.nordvpn.enable = true;
 }
