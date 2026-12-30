@@ -36,7 +36,7 @@
       unstable.postman
       file
       upx
-      unstable.devenv
+      devenv
       # unstable.arduino-ide
 
       # Creativity
